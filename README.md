@@ -1,9 +1,7 @@
 # Manjaro-OS-Scripts
 
-Bash scripts for Manjaro Linux setup, maintenance and monitoring.
+Bash scripts for Manjaro Linux maintenance.
 
-- `install/` software installation
-- `maintenance/` updates, backup, cleanup, logs
-- `monitoring/` connectivity, CPU, system and website checks
+- `maintenance/` update helper
 
-Compatibility: Manjaro/Arch-based Linux, Bash. Review before running; cleanup/install scripts change the system.
+Compatibility: Manjaro/Arch-based Linux, Bash.
