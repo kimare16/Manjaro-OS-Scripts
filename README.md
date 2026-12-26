@@ -1,2 +1,7 @@
 # Manjaro-OS-Scripts
-Scripts for Linux Manjaro 
+
+Bash scripts for Manjaro Linux maintenance.
+
+- `maintenance/` update helper
+
+Compatibility: Manjaro/Arch-based Linux, Bash.

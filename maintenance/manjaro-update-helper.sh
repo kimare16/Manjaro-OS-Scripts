@@ -6,7 +6,7 @@ set -o pipefail
 # =========================================================
 # Configuração
 # =========================================================
-BASE_DIR="/home/luisr/scripts/manjaro_update"
+BASE_DIR="$HOME/scripts/manjaro_update"
 STATE_DIR="${BASE_DIR}/state"
 LOG_DIR="${BASE_DIR}/logs"
 LOCK_DIR="${BASE_DIR}/lock"
